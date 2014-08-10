@@ -1,0 +1,5 @@
+== Dining Partners
+
+Connecting diners with the restaurants
+
+Lets use the wiki to collect ideas and the issue list to collect tasks and stories for implementation.
