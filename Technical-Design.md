@@ -8,3 +8,6 @@ Additional flows: Selected disclosure - the user can choose to share and what to
 
 ![Dining Partners Architecture](https://github.com/grahambrooks/dining.partners.web/blob/master/app/assets/img/architecture.png)
 
+The mobile application detects entering geofenced zones based on inherent location capabilities enhanced using known iBeacons. The beacons will be provided to restaurants to enhance the experience. The mobile app communicates with the web services to provide updated location and disclosure information that is then sent to the web user.
+
+The web site provides two primary views - one for the restaurant and another for the diner. The restaurant's view includes a 'real-time' web socket connection that allows the server to provide diner notifications.
