@@ -6,3 +6,5 @@ Once the location is known the restaurant can be informed of the user's preferen
 
 Additional flows: Selected disclosure - the user can choose to share and what to share when interacting with a restaurant. They might choose from a number of profiles - casual dining, business meal, romantic evening.
 
+![Dining Partners Architecture](https://github.com/grahambrooks/dining.partners.web/blob/master/app/assets/img/architecture.png)
+
