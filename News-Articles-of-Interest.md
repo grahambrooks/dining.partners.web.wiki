@@ -1,3 +1,0 @@
-[### Sosh Announces Partnership With OpenTable, Expands Into Washington D.C. And Chicago](http://techcrunch.com/2014/04/15/sosh-announces-partnership-with-opentable-expands-into-washington-d-c-and-chicago/)
-
-[### Tables, Tablets, Data And Eating - '.....Small and medium businesses are increasingly relying on data to better understand their customers. Innovation in data analytics and business intelligence enable businesses to collect more information than ever before about their customers’ preferences and values. But the trick is not in the collecting data – it’s in how you use it.......'](http://techcrunch.com/2014/09/01/tables-tablets-and-data/)
