@@ -1,6 +1,7 @@
 
 ## News Somewhat Directly Relevant
 * [What Consumers Want from Tablets in Restaurants](http://www.fsrmagazine.com/technology/what-consumers-want-tablets-restaurants?microsite=15) Dec 2014
+* [Tables, Tablets, Data And Eating](http://techcrunch.com/2014/09/01/tables-tablets-and-data/) Sept 2014
 * [Red Robin Builds a Better Allergy-Friendly Restaurant](http://www.fsrmagazine.com/health/red-robin-builds-better-allergy-friendly-restaurant) May 29, 2014
 * [Tech in the Hands of Servers](http://www.fsrmagazine.com/technology/tech-hands-servers) Sept 2014
 * [TGI Fridays Equips Servers with Microsoft Tablets](http://www.fsrmagazine.com/technology/tgi-fridays-equips-servers-microsoft-tablets?microsite=15) Jan 14, 2015
