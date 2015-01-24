@@ -5,6 +5,7 @@
 * [Tech in the Hands of Servers](http://www.fsrmagazine.com/technology/tech-hands-servers) Sept 2014
 * [TGI Fridays Equips Servers with Microsoft Tablets](http://www.fsrmagazine.com/technology/tgi-fridays-equips-servers-microsoft-tablets?microsite=15) Jan 14, 2015
 * [Harbortouch Adds Tableside iPad Ordering to POS](http://www.fsrmagazine.com/technology/harbortouch-adds-tableside-ipad-ordering-pos?microsite=15)
+* [Tanjarine Tablet Accommodates Guests and Servers](http://www.fsrmagazine.com/technology/tanjarine-tablet-accommodates-guests-and-servers?microsite=15) July 2014
 * [Educated Urbanites: The New Foodies](http://www.fsrmagazine.com/food-beverage/educated-urbanites-new-foodies) Dec 2011, old but thesis where it's advantageous for restaurants to gather comprehensive info about customer preferances
 
 ## Other Relevant News
@@ -12,6 +13,7 @@
 * [Mobile Payment Platform Dash Expands to Chicago](http://www.fsrmagazine.com/technology/mobile-payment-platform-dash-expands-chicago?microsite=15) Oct 2014... In addition to apple pay, there's Dash
 * [Technology Use In Restaurants On The Rise](http://www.fsrmagazine.com/technology/technology-use-restaurants-rise?microsite=15) Oct 2014
 * [buelo's Mexican Restaurants Partner with Ziosk Tablets](http://www.fsrmagazine.com/technology/abuelos-mexican-restaurants-partner-ziosk-tablets?microsite=15) Sept 2014
+* [Chili's Installs More Than 45,000 Ziosk Tablets](http://www.fsrmagazine.com/technology/chilis-installs-more-45000-ziosk-tablets?microsite=15) June 2014
 * [Tablets, Online Ordering Increase Check Averages at Olive Garden](http://www.fsrmagazine.com/technology/tablets-online-ordering-increase-check-averages-olive-garden?microsite=15) Sept 2014
 * [Upselling with Tablet and Smartphone Ordering](http://www.fsrmagazine.com/technology/upselling-tablet-and-smartphone-ordering?microsite=15) Sept 2014
 
