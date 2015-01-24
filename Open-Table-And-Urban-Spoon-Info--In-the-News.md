@@ -8,3 +8,5 @@ _OpenTable vice president of consumer marketing Scott Jampol says the company is
 _“A lot of the acquisition pieces represent an evolution in our strategy to take OpenTable from a transaction company—which is about how many reservations we produce—to providing great dining experiences,” he says, adding the company is looking at how it can impact customers before, during, and after a dining experience._
 
 Increasingly, reservation-taking restaurants are latching onto the apps and website widgets of OpenTable or one of its smaller competitors. Now, as Jampol attests, such services are expanding beyond just the point of reservation.
+
+* [Sosh Announces Partnership With OpenTable, Expands Into Washington D.C. And Chicago](http://techcrunch.com/2014/04/15/sosh-announces-partnership-with-opentable-expands-into-washington-d-c-and-chicago/)
