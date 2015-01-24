@@ -1,4 +1,5 @@
 * [The Pros and Cons of OpenTable](http://www.fsrmagazine.com/marketing/pros-and-cons-opentable?microsite=15) Sept 2014 ...
+
 _.....“No one can compete with OpenTable’s reach, and no one can compete with its marketing,” says Four Corners director Ryan Indovina._
 _.....For restaurants, other reservation systems exist, but none has near the market share of OpenTable. In addition, the company has aggressively acquired competing reservation systems. In summer 2013, OpenTable acquired Rezbook, UrbanSpoon’s reservation management system. In December, it purchased reservation system Quickcue. And in February, OpenTable bought Ness Computing, the owner of a personalized restaurant recommendation app._
 
